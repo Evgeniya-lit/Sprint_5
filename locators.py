@@ -10,7 +10,7 @@ PUBLISH_BUTTON = (By.XPATH, "//button[text()='Опубликовать']")
 
 EMAIL = (By.NAME, "email")
 PASSWORD = (By.NAME, "password")
-SUBMIT_PASSWORD = (By.NAME, "submitPassword")
+PASSWORD_CONFIRM = (By.NAME, "submitPassword")
 
 PROFILE_AVATAR = (By.CLASS_NAME, 'svgSmall')
 PROFILE_NAME = (By.CSS_SELECTOR, '.profileText.name')
